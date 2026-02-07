@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Tebak Kartu Bahasa Arab</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎴 Tebak Kartu Bahasa Arab</h1>
+
+<div class="card">
+  <img id="image" src="" alt="gambar">
+  <h2 id="arab">...</h2>
+  <p id="arti" class="hidden">...</p>
+</div>
+
+<p id="feedback" class="feedback hidden"></p>
+
+<button onclick="showAnswer()">👁️ Tampilkan Jawaban</button>
+<div class="buttons">
+  <button class="true" onclick="nextCard(true)">✅ Benar</button>
+  <button class="false" onclick="nextCard(false)">❌ Salah</button>
+</div>
+
+<h3>Skor: <span id="score">0</span></h3>
+
+<script src="script.js"></script>
+</body>
+</html>

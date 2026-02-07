@@ -1,0 +1,27 @@
+[
+  {
+    "arab": "قَلَمٌ",
+    "arti": "Pena",
+    "image": "images/pen.jpg"
+  },
+  {
+    "arab": "كِتَابٌ",
+    "arti": "Buku",
+    "image": "images/book.jpg"
+  },
+  {
+    "arab": "مَدْرَسَةٌ",
+    "arti": "Sekolah",
+    "image": "images/school.png"
+  },
+  {
+    "arab": "طَالِبٌ",
+    "arti": "Siswa",
+    "image": "images/student.png"
+  },
+  {
+    "arab": "مُعَلِّمٌ",
+    "arti": "Guru",
+    "image": "images/teacher.png"
+  }
+]
