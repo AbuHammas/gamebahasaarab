@@ -68,3 +68,11 @@ function nextCard(userSaysCorrect) {
     newQuestion();
   }, 1800);
 }
+
+function showAbout() {
+  document.getElementById("about").classList.remove("hidden");
+}
+
+function closeAbout() {
+  document.getElementById("about").classList.add("hidden");
+}

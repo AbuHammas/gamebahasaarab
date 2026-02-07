@@ -69,3 +69,28 @@ button {
 .hidden {
   display: none;
 }
+
+copyright, footer.copyright {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #7f8c8d;
+  text-align: center;
+}
+
+.about {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 80%;
+  max-width: 300px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  z-index: 999;
+}
+
+.about button {
+  margin-top: 10px;
+}
