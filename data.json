@@ -1,27 +1,40 @@
 [
-  {
-    "arab": "قَلَمٌ",
-    "arti": "Pena",
-    "image": "images/pen.jpg"
-  },
-  {
-    "arab": "كِتَابٌ",
-    "arti": "Buku",
-    "image": "images/book.jpg"
-  },
-  {
-    "arab": "مَدْرَسَةٌ",
-    "arti": "Sekolah",
-    "image": "images/school.png"
-  },
-  {
-    "arab": "طَالِبٌ",
-    "arti": "Siswa",
-    "image": "images/student.png"
-  },
-  {
-    "arab": "مُعَلِّمٌ",
-    "arti": "Guru",
-    "image": "images/teacher.png"
-  }
+  
+  { "arab": "سَبُّورَةٌ", "arti": "Papan Tulis", "image": "images/sabburah.png", "kategori": "sekolah" },
+  { "arab": "كُرَّاسَةٌ", "arti": "Buku Tulis", "image": "images/notebook.png", "kategori": "sekolah"  },
+  { "arab": "مِسْطَرَةٌ", "arti": "Penggaris", "image": "images/ruler.png", "kategori": "sekolah"  },
+  { "arab": "طَبَاشِيرٌ", "arti": "Kapur", "image": "images/chalk.png", "kategori": "sekolah"  },
+  { "arab": "مِمْسَحَةٌ", "arti": "Penghapus", "image": "images/eraser.png", "kategori": "sekolah"  },
+  { "arab": "فِرْجَارٌ", "arti": "Jangka", "image": "images/compass.png", "kategori": "sekolah"  },
+
+  
+  { "arab": "هٰذَا", "arti": "Ini (Laki-laki)", "image": "images/hadza.png", "kategori": "dhamir"  },
+  { "arab": "هٰذِهِ", "arti": "Ini (Perempuan)", "image": "images/hadzihi.png", "kategori": "dhamir" },
+  { "arab": "ذٰلِكَ", "arti": "Itu (Laki-laki)", "image": "images/dzalika.png", "kategori": "dhamir" },
+  { "arab": "تِلْكَ", "arti": "Itu (Perempuan)", "image": "images/tilka.png", "kategori": "dhamir" },
+
+  
+  { "arab": "فَلَّاحٌ", "arti": "Petani", "image": "images/farmer.png", "kategori": "profesi" },
+  { "arab": "جُنْدِيٌّ", "arti": "Tentara", "image": "images/soldier.png", "kategori": "profesi" },
+  { "arab": "طَبِيبٌ", "arti": "Dokter", "image": "images/doctor.png", "kategori": "profesi" },
+  { "arab": "مُهَنْدِسٌ", "arti": "Insinyur", "image": "images/engineer.png", "kategori": "profesi" },
+  { "arab": "تَاجِرٌ", "arti": "Pedagang", "image": "images/trader.png", "kategori": "profesi" },
+
+  
+  { "arab": "جَبَلٌ", "arti": "Gunung", "image": "images/mountain.png", "kategori": "alam" },
+  { "arab": "شَجَرَةٌ", "arti": "Pohon", "image": "images/tree.png", "kategori": "alam"  },
+  { "arab": "سَمَاءٌ", "arti": "Langit", "image": "images/sky.png", "kategori": "alam"  },
+  { "arab": "سَحَابٌ", "arti": "Awan", "image": "images/cloud.png", "kategori": "alam"  },
+
+  
+  { "arab": "مَوْزٌ", "arti": "Pisang", "image": "images/banana.png", "kategori": "buah"  },
+  { "arab": "تُفَّاحَةٌ", "arti": "Apel", "image": "images/apple.png", "kategori": "buah"  },
+  { "arab": "بُرْتُقَالٌ", "arti": "Jeruk", "image": "images/orange.png", "kategori": "buah"  },
+  { "arab": "نَارْجِيلٌ", "arti": "Kelapa", "image": "images/coconut.png", "kategori": "buah"  },
+
+  
+  { "arab": "السِّبَاحَةُ", "arti": "Berenang", "image": "images/swimming.png", "kategori": "olahraga"},
+  { "arab": "الرِّمَايَةُ", "arti": "Memanah", "image": "images/archery.png", "kategori": "olahraga"  },
+  { "arab": "كُرَةُ الْقَدَمِ", "arti": "Sepak Bola", "image": "images/soccer.png", "kategori": "olahraga"},
+  { "arab": "كُرَةُ السَّلَّةِ", "arti": "Bola Basket", "image": "images/basketball.png", "kategori": "olahraga"}
 ]

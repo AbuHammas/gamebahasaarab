@@ -11,6 +11,13 @@
 <h1>🎴 Tebak Kartu Bahasa Arab</h1>
 <button onclick="showAbout()">ℹ️ Tentang</button>
 
+
+<div class="mode">
+  <button onclick="setMode('latihan')">🎮 Mode Latihan</button>
+  <button onclick="setMode('evaluasi')">🧪 Mode Evaluasi</button>
+  <button onclick="setMode('pg')">📝 Pilihan Ganda</button>
+</div>
+
 <div id="about" class="about hidden">
   <p>
     <strong>Tebak Kartu Bahasa Arab</strong><br><br>
@@ -29,13 +36,20 @@
   <p id="arti" class="hidden">...</p>
 </div>
 
+<!-- tombol latihan -->
+<div id="kontrol">
+  <button onclick="nextCard(true)">✅ Benar</button>
+  <button onclick="nextCard(false)">❌ Salah</button>
+</div>
+
+<!-- pilihan ganda -->
+<div id="pilihan" class="hidden">
+  <button onclick="jawabPG('A')">🅰️</button>
+  <button onclick="jawabPG('B')">🅱️</button>
+</div>
+
 <p id="feedback" class="feedback hidden"></p>
 
-<button onclick="showAnswer()">👁️ Tampilkan Jawaban</button>
-<div class="buttons">
-  <button class="true" onclick="nextCard(true)">✅ Benar</button>
-  <button class="false" onclick="nextCard(false)">❌ Salah</button>
-</div>
 
 <h3>Skor: <span id="score">0</span></h3>
 
