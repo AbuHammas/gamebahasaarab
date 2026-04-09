@@ -166,6 +166,10 @@ function nextCard(userSaysCorrect) {
 
     feedback.classList.remove("hidden");
 
+    
+    // 🔥 TAMBAHKAN INI
+    currentSoal++;
+
     setTimeout(newQuestion, 3000);
   }
 
